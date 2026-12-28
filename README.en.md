@@ -4,9 +4,9 @@
 
 [简体中文](README.md) · [Report a problem](https://github.com/chengcei/energy-bank/issues) · [Suggest an improvement](https://github.com/chengcei/energy-bank/issues/new)
 
-Energy Bank is an Android time-management app in beta. Treat focus as a deposit and entertainment as spending, with Xiaoyuan by your side.
+Energy Bank is an Android time-management app. Treat focus as a deposit and entertainment as spending, with Xiaoyuan by your side.
 
-This repository contains the product overview, updates and feedback. The application source code is not published here.
+This repository contains the product overview, updates and feedback. The application source code and APK downloads are not published here.
 
 ## A bank for your time
 
@@ -14,12 +14,13 @@ This repository contains the product overview, updates and feedback. The applica
 - **Deposit focus time:** allow yourself an optional preparation period, then confirm when you are ready to begin.
 - **Track entertainment spending:** select apps to manage. With the required system access enabled, their usage reduces your allowance; when it runs out, Energy Bank brings you back to the app.
 - **Meet Xiaoyuan:** choose a male or female companion with matching built-in Chinese and English voice prompts. Light, dark and system themes are available.
+- **Liquid-glass navigation:** the bottom navigation follows swipes with a spring indicator and compatibility effects for older Android versions.
 - **Choose quiet reminders:** optional focus Do Not Disturb and system screen pinning. Completion reminders are silent by default during Do Not Disturb, with a vibration-only option subject to system settings.
 - **Keep it local:** core features work without an account. An optional local account supports an encrypted transfer string plus your original password to restore the exported account and ledger snapshot on another device. There is no automatic cloud sync.
 
 ## Screenshots
 
-The screenshots below show the Chinese interface; English is also available in the app.
+The screenshots below show the Chinese interface. English is also available in the app.
 
 <p>
   <img src="docs/images/home.png" width="300" alt="Home: available time, Xiaoyuan, focus deposits, entertainment spending and the focus button">
@@ -28,11 +29,21 @@ The screenshots below show the Chinese interface; English is also available in t
 
 ## Current status
 
-**Current development version: 0.7.4-beta · Android beta**
+**Current development version: 0.8.2-beta · Android beta**
 
-This update restores the rounded card layout and adds YouTube, X, GitHub and BiliBili author icons at the bottom of the profile page.
+Recent work includes:
 
-Emulator checks have been completed. More testing on physical devices is needed, particularly for lock-screen and background completion reminders, entertainment deductions, and layouts at different screen and font sizes. The app has not launched on an app store. Please contact the author through the social profiles below about participating in testing.
+- Refined liquid-glass bottom navigation with swipe following, a spring indicator and older-version compatibility effects.
+- Shorter permission explanations for Do Not Disturb, screen pinning, accessibility and background reminders.
+- A runtime notification permission flow on Android 13 and above.
+- Local accounts, encrypted transfer strings, male and female Xiaoyuan voices, focus timing, energy credits and entertainment limits remain available.
+- The support page has a payment-method picker, but the Alipay and overseas checkout destinations are still being verified. Unverified payment links are not enabled in the app.
+
+Emulator checks are complete and physical-device testing is in progress. 0.8.2-beta has launched successfully on an OPPO Reno5 5G running Android 13. The latest permission-flow build still needs to be reinstalled for continued acceptance testing. The main checks are lock-screen and background reminders, entertainment deductions, permission flow, and layout at different screen sizes and font scales.
+
+The app has not launched on an app store. Contact the author through the social profiles below about test builds and volunteer testing.
+
+See [CHANGELOG.md](CHANGELOG.md) for the update history.
 
 ## Feedback
 
@@ -41,9 +52,10 @@ Please use [Issues](https://github.com/chengcei/energy-bank/issues) and include:
 1. Device brand and model, Android version and app version.
 2. Steps to reproduce, expected behaviour and what actually happened.
 3. For reminder problems, whether the screen was locked, the app was in the background, or Do Not Disturb or battery saver was enabled.
-4. A screenshot or short recording, if convenient.
+4. For permission problems, whether the system prompt appeared and what you selected.
+5. A screenshot or short recording, if convenient.
 
-Do not post passwords, encrypted transfer strings or recordings containing private notifications.
+Do not post passwords, encrypted transfer strings, payment information or recordings containing private notifications.
 
 ## Author
 
