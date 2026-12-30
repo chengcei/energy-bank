@@ -29,7 +29,7 @@ The screenshots below show the Chinese interface. English is also available in t
 
 ## Current status
 
-**Current development version: 0.8.2-beta · Android beta**
+**Current development version: 0.8.3-beta · Android beta**
 
 Recent work includes:
 
@@ -38,10 +38,15 @@ Recent work includes:
 - A runtime notification permission flow on Android 13 and above.
 - Local accounts, encrypted transfer strings, male and female Xiaoyuan voices, focus timing, energy credits and entertainment limits remain available.
 - The support page has a payment-method picker, but the Alipay and overseas checkout destinations are still being verified. Unverified payment links are not enabled in the app.
+- The theme button now switches directly between light and dark mode, and settings cards expand with a smoother motion.
 
 Emulator checks are complete and physical-device testing is in progress. 0.8.2-beta has launched successfully on an OPPO Reno5 5G running Android 13. The latest permission-flow build still needs to be reinstalled for continued acceptance testing. The main checks are lock-screen and background reminders, entertainment deductions, permission flow, and layout at different screen sizes and font scales.
 
 The app has not launched on an app store. Contact the author through the social profiles below about test builds and volunteer testing.
+
+The current UI test build is 0.8.3-beta.
+
+The UI remains Kotlin and Jetpack Compose. Rust is reserved for a possible standalone accounting-core experiment instead of a full rewrite.
 
 See [CHANGELOG.md](CHANGELOG.md) for the update history.
 
