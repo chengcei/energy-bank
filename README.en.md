@@ -38,7 +38,7 @@ Recent work includes:
 - A runtime notification permission flow on Android 13 and above.
 - Local accounts, encrypted transfer strings, male and female Xiaoyuan voices, focus timing, energy credits and entertainment limits remain available.
 - The support page has a payment-method picker, but the Alipay and overseas checkout destinations are still being verified. Unverified payment links are not enabled in the app.
-- The theme button now switches directly between light and dark mode, and settings cards expand with a smoother motion.
+- The theme button now switches directly between light and dark mode with a crossfade, and settings cards and regular options have smoother motion feedback.
 
 Emulator checks are complete and physical-device testing is in progress. 0.8.2-beta has launched successfully on an OPPO Reno5 5G running Android 13. The latest permission-flow build still needs to be reinstalled for continued acceptance testing. The main checks are lock-screen and background reminders, entertainment deductions, permission flow, and layout at different screen sizes and font scales.
 
